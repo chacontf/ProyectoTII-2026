@@ -1,0 +1,4529 @@
+(kicad_pcb
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(general
+		(thickness 1.6)
+		(legacy_teardrops no)
+	)
+	(paper "A4")
+	(title_block
+		(title "Wearable háptico de navegación asistida")
+		(date "2026-12-10")
+		(rev "2.0")
+		(company "UNAL - Taller de Ingeniería Electrónica")
+	)
+	(layers
+		(0 "F.Cu" signal)
+		(2 "B.Cu" signal)
+		(9 "F.Adhes" user "F.Adhesive")
+		(11 "B.Adhes" user "B.Adhesive")
+		(13 "F.Paste" user)
+		(15 "B.Paste" user)
+		(5 "F.SilkS" user "F.Silkscreen")
+		(7 "B.SilkS" user "B.Silkscreen")
+		(1 "F.Mask" user)
+		(3 "B.Mask" user)
+		(17 "Dwgs.User" user "User.Drawings")
+		(19 "Cmts.User" user "User.Comments")
+		(21 "Eco1.User" user "User.Eco1")
+		(23 "Eco2.User" user "User.Eco2")
+		(25 "Edge.Cuts" user)
+		(27 "Margin" user)
+		(31 "F.CrtYd" user "F.Courtyard")
+		(29 "B.CrtYd" user "B.Courtyard")
+		(35 "F.Fab" user)
+		(33 "B.Fab" user)
+	)
+	(setup
+		(pad_to_mask_clearance 0)
+		(allow_soldermask_bridges_in_footprints no)
+		(tenting
+			(front yes)
+			(back yes)
+		)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(filling no)
+		(pcbplotparams
+			(layerselection 0x00000000_00000000_55555555_5755557e)
+			(plot_on_all_layers_selection 0x00000000_00000000_00000000_00000000)
+			(disableapertmacros no)
+			(usegerberextensions no)
+			(usegerberattributes yes)
+			(usegerberadvancedattributes yes)
+			(creategerberjobfile yes)
+			(dashed_line_dash_ratio 12)
+			(dashed_line_gap_ratio 3)
+			(svgprecision 4)
+			(plotframeref no)
+			(mode 1)
+			(useauxorigin no)
+			(pdf_front_fp_property_popups yes)
+			(pdf_back_fp_property_popups yes)
+			(pdf_metadata yes)
+			(pdf_single_document no)
+			(dxfpolygonmode yes)
+			(dxfimperialunits yes)
+			(dxfusepcbnewfont yes)
+			(psnegative no)
+			(psa4output no)
+			(plot_black_and_white yes)
+			(sketchpadsonfab no)
+			(plotpadnumbers no)
+			(hidednponfab no)
+			(sketchdnponfab yes)
+			(crossoutdnponfab yes)
+			(subtractmaskfromsilk no)
+			(outputformat 1)
+			(mirror no)
+			(drillshape 0)
+			(scaleselection 1)
+			(outputdirectory "gerbers2/")
+		)
+	)
+	(footprint "Wearable:HC-SR04_Header_1x04"
+		(layer "F.Cu")
+		(uuid "003e694f-b624-5ded-a70a-e596e298cf52")
+		(at 179 126.24)
+		(descr "Conector 1x04 paso 2.54 para el HC-SR04 (con cables)")
+		(property "Reference" "U2"
+			(at 3 -1.24 0)
+			(layer "F.Fab")
+			(uuid "efb3aa3d-84ea-5fb9-82ee-f50d0483c869")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+			)
+		)
+		(property "Value" "HC-SR04"
+			(at 1 10.76 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9e040de5-d23c-5054-85a9-db51404dc1fb")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "918063da-a672-444b-97ba-3f90faa51a35")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "82e16017-9ac6-4c05-ade2-b78ea3f134f6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(path "/24321123-2363-56bb-b753-7a96a09009d9")
+		(sheetfile "wearable_haptico.kicad_sch")
+		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_rect
+			(start -1.33 -1.33)
+			(end 1.33 8.95)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "ad128688-fbc2-5ea8-b31b-abeeb724d7b6")
+		)
+		(fp_rect
+			(start -1.8 -1.8)
+			(end 1.8 9.42)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "db78b825-b9cc-5aee-9615-21cf558da210")
+		)
+		(fp_text user "HC-SR04"
+			(at 0 -2.4 0)
+			(layer "F.SilkS")
+			(uuid "a12b6289-04a1-578c-81b0-0a14d680dd68")
+			(effects
+				(font
+					(size 0.7 0.7)
+					(thickness 0.105)
+				)
+			)
+		)
+		(fp_text user "VCC"
+			(at 2.2 0 0)
+			(layer "F.SilkS")
+			(uuid "ddee053a-137a-5546-99f0-219894468a7a")
+			(effects
+				(font
+					(size 0.7 0.7)
+					(thickness 0.105)
+				)
+				(justify left)
+			)
+		)
+		(fp_text user "TRIG"
+			(at 2.2 2.54 0)
+			(layer "F.SilkS")
+			(uuid "e14dd851-aa8d-5b0d-b274-8c8a459b3924")
+			(effects
+				(font
+					(size 0.7 0.7)
+					(thickness 0.105)
+				)
+				(justify left)
+			)
+		)
+		(fp_text user "ECHO"
+			(at 2.2 5.08 0)
+			(layer "F.SilkS")
+			(uuid "3c19176b-a74e-5175-b847-cf66a238f2a4")
+			(effects
+				(font
+					(size 0.7 0.7)
+					(thickness 0.105)
+				)
+				(justify left)
+			)
+		)
+		(fp_text user "GND"
+			(at 2.2 7.62 0)
+			(layer "F.SilkS")
+			(uuid "78e75664-617e-570a-8de1-30ef955fcc2d")
+			(effects
+				(font
+					(size 0.7 0.7)
+					(thickness 0.105)
+				)
+				(justify left)
+			)
+		)
+		(pad "1" thru_hole rect
+			(at 0 0)
+			(size 1.7 1.7)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "+5V")
+			(pintype "passive")
+			(uuid "acd9414e-0067-5b6d-8977-44039e878e4b")
+		)
+		(pad "2" thru_hole oval
+			(at 0 2.54)
+			(size 1.7 1.7)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "/TRIG")
+			(pintype "passive")
+			(uuid "1a3c85c9-9795-575d-b023-c6941fd9932b")
+		)
+		(pad "3" thru_hole oval
+			(at 0 5.08)
+			(size 1.7 1.7)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "/ECHO_5V")
+			(pintype "passive")
+			(uuid "3d9fcdde-6406-515b-88a1-9d2985092efd")
+		)
+		(pad "4" thru_hole oval
+			(at 0 7.62)
+			(size 1.7 1.7)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "GND")
+			(pintype "passive")
+			(uuid "e64e36cf-6968-59e9-b2e3-dc6b741273b4")
+		)
+		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x04_P2.54mm_Vertical.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x04_P2.54mm_Vertical.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x04_P2.54mm_Vertical.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x04_P2.54mm_Vertical.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "Wearable:MountingHole_3.2mm_M3"
+		(layer "F.Cu")
+		(uuid "039a6735-f3a6-58ca-85cc-0e024927ac84")
+		(at 89.5 154.5)
+		(descr "Agujero de montaje M3 sin metalizar")
+		(property "Reference" "H3"
+			(at 0 -4.2 0)
+			(layer "F.Fab")
+			(uuid "e6a826f8-359a-5418-81f0-d3631b201267")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+			)
+		)
+		(property "Value" "M3"
+			(at 0 4.2 0)
+			(layer "F.Fab")
+			(uuid "a085b6c0-3562-550e-a704-7ee0e2a436ec")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fbcc14db-8374-4885-a49e-d0c715f23ba8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5085f09d-c9a2-4da9-9006-2be38ce37558")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_circle
+			(center 0 0)
+			(end 3.2 0)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(fill no)
+			(layer "Cmts.User")
+			(uuid "96e5d45a-c47c-5337-a978-d203e3066a22")
+		)
+		(fp_rect
+			(start -3.45 -3.45)
+			(end 3.45 3.45)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "93086d8b-f8eb-5be7-abc1-326192229677")
+		)
+		(pad "" np_thru_hole circle
+			(at 0 0)
+			(size 3.2 3.2)
+			(drill 3.2)
+			(layers "*.Cu" "*.Mask")
+			(uuid "5728ce59-8761-5a5a-b80e-60d801eeaa91")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "Wearable:MountingHole_3.2mm_M3"
+		(layer "F.Cu")
+		(uuid "042566ed-82ea-5b2a-9688-7d0a62c87c37")
+		(at 181.5 154.5)
+		(descr "Agujero de montaje M3 sin metalizar")
+		(property "Reference" "H4"
+			(at 0 -4.2 0)
+			(layer "F.Fab")
+			(uuid "127d6d58-5c28-5474-9a40-688d119c90ed")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+			)
+		)
+		(property "Value" "M3"
+			(at 0 4.2 0)
+			(layer "F.Fab")
+			(uuid "718f590f-4b30-58d6-9d10-c6b96038bf1b")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4f83df18-188a-4d78-9dab-afa13fd3bb6b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e49d2e6f-f2a9-462c-b5a4-339843d7bbfd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_circle
+			(center 0 0)
+			(end 3.2 0)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(fill no)
+			(layer "Cmts.User")
+			(uuid "0d8d54df-dfcf-5a9d-9589-d92a834889f7")
+		)
+		(fp_rect
+			(start -3.45 -3.45)
+			(end 3.45 3.45)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "8e910f6d-e674-565b-900a-6c98ec85a90d")
+		)
+		(pad "" np_thru_hole circle
+			(at 0 0)
+			(size 3.2 3.2)
+			(drill 3.2)
+			(layers "*.Cu" "*.Mask")
+			(uuid "25653c2f-b255-583c-ab75-2a5011de07f9")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "Wearable:LED_D5.0mm"
+		(layer "F.Cu")
+		(uuid "076cecbd-8abc-5c24-931e-a1ce2f69b3ac")
+		(at 154.54 138.5 180)
+		(descr "LED 5 mm. Pad 1 (cuadrado, lado plano) = cátodo")
+		(property "Reference" "D2"
+			(at -3 0 180)
+			(layer "F.SilkS")
+			(uuid "89ea4a51-0851-5e92-8504-468747dd82a8")
+			(effects
+				(font
+					(size 0.9 0.9)
+					(thickness 0.135)
+				)
+			)
+		)
+		(property "Value" "LED verde"
+			(at 1.54 -6.5 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "99608c65-67bc-517d-af53-35a4c0c9fc38")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9c744b68-69c2-4c52-8a4b-c3bf78167453")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "644ca699-e35a-459c-9907-7185dc064d8c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(path "/2b23bb70-1e49-56dd-98e4-321aabe006e8")
+		(sheetfile "wearable_haptico.kicad_sch")
+		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -1.23 -1.6)
+			(end -1.23 1.6)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "e55fe6ba-9655-5811-a23b-6b524c7b52ca")
+		)
+		(fp_circle
+			(center 1.27 0)
+			(end 3.77 0)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "b776ab0b-170e-5d64-89ec-7a073f192152")
+		)
+		(fp_rect
+			(start -1.95 -3.25)
+			(end 4.5 3.25)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "217de8d7-0212-52db-a3f6-173365744b94")
+		)
+		(pad "1" thru_hole rect
+			(at 0 0 180)
+			(size 1.8 1.8)
+			(drill 0.9)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "GND")
+			(pintype "passive")
+			(uuid "7fe09084-1114-5566-82e8-9cf84de51221")
+		)
+		(pad "2" thru_hole circle
+			(at 2.54 0 180)
+			(size 1.8 1.8)
+			(drill 0.9)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "Net-(D2-A)")
+			(pintype "passive")
+			(uuid "d65ad5c0-a7d1-57bd-9fe7-c9f789cb4df8")
+		)
+		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/LED_THT.3dshapes/LED_D5.0mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KICAD10_3DMODEL_DIR}/LED_THT.3dshapes/LED_D5.0mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KICAD10_3DMODEL_DIR}/LED_THT.3dshapes/LED_D5.0mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KICAD10_3DMODEL_DIR}/LED_THT.3dshapes/LED_D5.0mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "Wearable:LED_D5.0mm"
+		(layer "F.Cu")
+		(uuid "1b6b738c-3b9f-579f-b81b-f42263656275")
+		(at 162.54 138.5 180)
+		(descr "LED 5 mm. Pad 1 (cuadrado, lado plano) = cátodo")
+		(property "Reference" "D3"
+			(at -3 0 180)
+			(layer "F.SilkS")
+			(uuid "b5eaf806-c266-5ff7-86ee-8b5639ce6b47")
+			(effects
+				(font
+					(size 0.9 0.9)
+					(thickness 0.135)
+				)
+			)
+		)
+		(property "Value" "LED rojo"
+			(at 1.27 3.6 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2fe067ea-a9c4-5188-8ef2-5544c4bcd18a")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f63b0554-6dcd-4543-aed5-15d9d211660f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "61c41008-2441-49c0-8fc3-74657b9d0d1a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(path "/20ca8fc1-d31b-5cb1-a74f-3d8f4303011f")
+		(sheetfile "wearable_haptico.kicad_sch")
+		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -1.23 -1.6)
+			(end -1.23 1.6)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "1b12ddb4-cdb8-5515-8f5e-a832b464713b")
+		)
+		(fp_circle
+			(center 1.27 0)
+			(end 3.77 0)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "d79914cd-0cf8-5548-93ef-5594932a7676")
+		)
+		(fp_rect
+			(start -1.95 -3.25)
+			(end 4.5 3.25)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "56cffca2-c59a-5404-88c2-4060d8e2be47")
+		)
+		(pad "1" thru_hole rect
+			(at 0 0 180)
+			(size 1.8 1.8)
+			(drill 0.9)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "GND")
+			(pintype "passive")
+			(uuid "a50d9c01-6197-5eb5-b098-60e3e54baf0b")
+		)
+		(pad "2" thru_hole circle
+			(at 2.54 0 180)
+			(size 1.8 1.8)
+			(drill 0.9)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "Net-(D3-A)")
+			(pintype "passive")
+			(uuid "0b94a5b1-ae65-5ec8-9613-3de58d2f309e")
+		)
+		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/LED_THT.3dshapes/LED_D5.0mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KICAD10_3DMODEL_DIR}/LED_THT.3dshapes/LED_D5.0mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KICAD10_3DMODEL_DIR}/LED_THT.3dshapes/LED_D5.0mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KICAD10_3DMODEL_DIR}/LED_THT.3dshapes/LED_D5.0mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "Wearable:R_Axial_DIN0207_P10.16mm"
+		(layer "F.Cu")
+		(uuid "3d492565-c071-56c8-ac86-11c06e166325")
+		(at 104.16 122.5 180)
+		(descr "Resistencia axial 1/4 W, paso 10.16 mm")
+		(property "Reference" "R8"
+			(at 5.08 0 180)
+			(layer "F.SilkS")
+			(uuid "438c6ce5-84de-5462-ab06-0f524450a0e1")
+			(effects
+				(font
+					(size 0.9 0.9)
+					(thickness 0.135)
+				)
+			)
+		)
+		(property "Value" "100k"
+			(at 4.66 -2.5 180)
+			(layer "F.Fab")
+			(uuid "7049a311-fb94-5e39-a69f-de541597e1fa")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "39cdb07e-90c5-47e0-8ba3-0ed17cb36398")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2794779c-92f6-4432-940b-2b611caf3668")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(path "/9a9bc7cc-9443-52d8-b4dc-479b37cad12e")
+		(sheetfile "wearable_haptico.kicad_sch")
+		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start 9.12 0)
+			(end 8.23 0)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "ba957e85-18d5-53ab-8793-4e8deae7500b")
+		)
+		(fp_line
+			(start 1.04 0)
+			(end 1.93 0)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "b30246fc-8aa5-53f2-a78c-9ba10b236578")
+		)
+		(fp_rect
+			(start 1.93 -1.37)
+			(end 8.23 1.37)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "53b3129a-e087-5e4d-a62d-5f4255874fae")
+		)
+		(fp_rect
+			(start -1.05 -1.5)
+			(end 11.21 1.5)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "77aa61a4-750c-5e8a-bc62-2f34ad18a80f")
+		)
+		(fp_rect
+			(start 2.05 -1.25)
+			(end 8.11 1.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "b85560be-4cf9-5a84-ae54-b7ef34facddd")
+		)
+		(pad "1" thru_hole rect
+			(at 0 0 180)
+			(size 1.6 1.6)
+			(drill 0.8)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "/BAT_ADC")
+			(pintype "passive")
+			(uuid "defe7770-25b0-51a5-9995-c1e1ba994b39")
+		)
+		(pad "2" thru_hole circle
+			(at 10.16 0 180)
+			(size 1.6 1.6)
+			(drill 0.8)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "GND")
+			(pintype "passive")
+			(uuid "b1ef0f36-8c96-53b3-bdb7-0569dcaca641")
+		)
+		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "Wearable:ESP32_DevKit_V1_30pin_Socket"
+		(layer "F.Cu")
+		(uuid "411c4835-66d2-5d3c-9f24-8eeb75acfc5f")
+		(at 110 111)
+		(descr "Zócalos hembra 2x15 para ESP32 DevKit V1 (30 pines), separación entre filas 25.4 mm")
+		(property "Reference" "U1"
+			(at 12.7 14 0)
+			(layer "F.SilkS")
+			(uuid "b1c78aff-7088-537a-bacc-37aa93e29e0c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "ESP32 DevKit V1"
+			(at 12.7 17 0)
+			(layer "F.Fab")
+			(uuid "d8688d41-3184-5c64-9260-d438183fb0d1")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cdf25229-0980-47f0-afbd-98c2e88b33bc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "299f418e-07cf-4115-a934-7bbf0023d7ef")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(path "/53dd2a68-5acd-543d-b986-b693b03324e8")
+		(sheetfile "wearable_haptico.kicad_sch")
+		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_rect
+			(start -1.3 -9.5)
+			(end 26.7 42)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "1fec5183-32df-57b2-908a-aa4e1c3d01cc")
+		)
+		(fp_rect
+			(start -1.27 -1.27)
+			(end 1.27 36.83)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "181e897f-b092-510f-8a4b-220010d4c7d6")
+		)
+		(fp_rect
+			(start 24.13 -1.27)
+			(end 26.67 36.83)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "17ade771-8f9b-5133-a347-3590cb2cc0a2")
+		)
+		(fp_rect
+			(start -1.55 -9.75)
+			(end 26.95 42.25)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "8c3be90c-659d-5d74-af1d-4f94f4e6e03c")
+		)
+		(fp_rect
+			(start -1.3 -9.5)
+			(end 26.7 42)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "646cc7a0-cf13-5105-853d-d2661c5ada03")
+		)
+		(fp_text user "EN"
+			(at 1.4 0 0)
+			(layer "F.SilkS")
+			(uuid "311a62d9-ccd7-586d-98a7-f81cdd38a1c4")
+			(effects
+				(font
+					(size 0.7 0.7)
+					(thickness 0.105)
+				)
+				(justify left)
+			)
+		)
+		(fp_text user "VP"
+			(at 1.4 2.54 0)
+			(layer "F.SilkS")
+			(uuid "c10aac64-1109-5451-a8f6-0a808d43505e")
+			(effects
+				(font
+					(size 0.7 0.7)
+					(thickness 0.105)
+				)
+				(justify left)
+			)
+		)
+		(fp_text user "VN"
+			(at 1.4 5.08 0)
+			(layer "F.SilkS")
+			(uuid "3b899d83-3da7-5df1-834e-b748c29d41c4")
+			(effects
+				(font
+					(size 0.7 0.7)
+					(thickness 0.105)
+				)
+				(justify left)
+			)
+		)
+		(fp_text user "D34"
+			(at 1.4 7.62 0)
+			(layer "F.SilkS")
+			(uuid "64449823-cb04-5287-af33-bc1f9eb7f0e2")
+			(effects
+				(font
+					(size 0.7 0.7)
+					(thickness 0.105)
+				)
+				(justify left)
+			)
+		)
+		(fp_text user "D35"
+			(at 1.4 10.16 0)
+			(layer "F.SilkS")
+			(uuid "670ddae6-a770-5304-8cbb-ef2ea9a78396")
+			(effects
+				(font
+					(size 0.7 0.7)
+					(thickness 0.105)
+				)
+				(justify left)
+			)
+		)
+		(fp_text user "D32"
+			(at 1.4 12.7 0)
+			(layer "F.SilkS")
+			(uuid "a841b3c2-277e-50b4-b194-4b558a54b40a")
+			(effects
+				(font
+					(size 0.7 0.7)
+					(thickness 0.105)
+				)
+				(justify left)
+			)
+		)
+		(fp_text user "D33"
+			(at 1.4 15.24 0)
+			(layer "F.SilkS")
+			(uuid "89d28e99-1dd3-5606-8832-139487d94313")
+			(effects
+				(font
+					(size 0.7 0.7)
+					(thickness 0.105)
+				)
+				(justify left)
+			)
+		)
+		(fp_text user "D25"
+			(at 1.4 17.78 0)
+			(layer "F.SilkS")
+			(uuid "28d5d4e2-bd88-554a-8b16-e5ff93d401f5")
+			(effects
+				(font
+					(size 0.7 0.7)
+					(thickness 0.105)
+				)
+				(justify left)
+			)
+		)
+		(fp_text user "D26"
+			(at 1.4 20.32 0)
+			(layer "F.SilkS")
+			(uuid "993cefba-11db-51a2-b6c8-059b0b0b1712")
+			(effects
+				(font
+					(size 0.7 0.7)
+					(thickness 0.105)
+				)
+				(justify left)
+			)
+		)
+		(fp_text user "D27"
+			(at 1.4 22.86 0)
+			(layer "F.SilkS")
+			(uuid "66e4b3cc-9443-561b-9864-1cc6937e9ccd")
+			(effects
+				(font
+					(size 0.7 0.7)
+					(thickness 0.105)
+				)
+				(justify left)
+			)
+		)
+		(fp_text user "D14"
+			(at 1.4 25.4 0)
+			(layer "F.SilkS")
+			(uuid "08f4c60b-e28b-52b4-a018-d2919dce2047")
+			(effects
+				(font
+					(size 0.7 0.7)
+					(thickness 0.105)
+				)
+				(justify left)
+			)
+		)
+		(fp_text user "D12"
+			(at 1.4 27.94 0)
+			(layer "F.SilkS")
+			(uuid "31648eff-bdca-5968-8e0d-db682e1d66ed")
+			(effects
+				(font
+					(size 0.7 0.7)
+					(thickness 0.105)
+				)
+				(justify left)
+			)
+		)
+		(fp_text user "D13"
+			(at 1.4 30.48 0)
+			(layer "F.SilkS")
+			(uuid "be239296-5f58-5e75-802a-a2760b5f2822")
+			(effects
+				(font
+					(size 0.7 0.7)
+					(thickness 0.105)
+				)
+				(justify left)
+			)
+		)
+		(fp_text user "GND"
+			(at 1.4 33.02 0)
+			(layer "F.SilkS")
+			(uuid "95bb6eb6-6c59-59c1-bbff-aa5d6c873de9")
+			(effects
+				(font
+					(size 0.7 0.7)
+					(thickness 0.105)
+				)
+				(justify left)
+			)
+		)
+		(fp_text user "VIN"
+			(at 1.4 35.56 0)
+			(layer "F.SilkS")
+			(uuid "df451418-811f-5b53-b6c8-ffc16844b22e")
+			(effects
+				(font
+					(size 0.7 0.7)
+					(thickness 0.105)
+				)
+				(justify left)
+			)
+		)
+		(fp_text user "ESP32 DevKit V1"
+			(at 12.7 20 0)
+			(layer "F.SilkS")
+			(uuid "346fa138-1964-5349-a181-153b0e0848fb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(fp_text user "(30 pines)"
+			(at 12.7 22 0)
+			(layer "F.SilkS")
+			(uuid "d51d7af2-fa5b-5c26-9b4d-31cbb98061c2")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+			)
+		)
+		(fp_text user "USB"
+			(at 12.7 39.5 0)
+			(layer "F.SilkS")
+			(uuid "beb82a8a-2cfe-5cbf-be53-dfdf75274b5f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(fp_text user "D23"
+			(at 24 0 0)
+			(layer "F.SilkS")
+			(uuid "74fcc346-280f-55ef-a84e-ce86e2d3a35a")
+			(effects
+				(font
+					(size 0.7 0.7)
+					(thickness 0.105)
+				)
+				(justify right)
+			)
+		)
+		(fp_text user "D22"
+			(at 24 2.54 0)
+			(layer "F.SilkS")
+			(uuid "ecf904fc-83bd-595c-996d-118bb83be7e4")
+			(effects
+				(font
+					(size 0.7 0.7)
+					(thickness 0.105)
+				)
+				(justify right)
+			)
+		)
+		(fp_text user "TX0"
+			(at 24 5.08 0)
+			(layer "F.SilkS")
+			(uuid "82dbe794-2475-5285-800e-6497b2becf4a")
+			(effects
+				(font
+					(size 0.7 0.7)
+					(thickness 0.105)
+				)
+				(justify right)
+			)
+		)
+		(fp_text user "RX0"
+			(at 24 7.62 0)
+			(layer "F.SilkS")
+			(uuid "b2ea0888-7062-5c9a-99e0-54fc452013da")
+			(effects
+				(font
+					(size 0.7 0.7)
+					(thickness 0.105)
+				)
+				(justify right)
+			)
+		)
+		(fp_text user "D21"
+			(at 24 10.16 0)
+			(layer "F.SilkS")
+			(uuid "99340d65-168e-54f1-903f-2c5f434b3758")
+			(effects
+				(font
+					(size 0.7 0.7)
+					(thickness 0.105)
+				)
+				(justify right)
+			)
+		)
+		(fp_text user "D19"
+			(at 24 12.7 0)
+			(layer "F.SilkS")
+			(uuid "4336eda9-562b-5860-b270-cfd0dc6ebc40")
+			(effects
+				(font
+					(size 0.7 0.7)
+					(thickness 0.105)
+				)
+				(justify right)
+			)
+		)
+		(fp_text user "D18"
+			(at 24 15.24 0)
+			(layer "F.SilkS")
+			(uuid "50eecd24-5961-5679-b9e3-0cdab79c1080")
+			(effects
+				(font
+					(size 0.7 0.7)
+					(thickness 0.105)
+				)
+				(justify right)
+			)
+		)
+		(fp_text user "D5"
+			(at 24 17.78 0)
+			(layer "F.SilkS")
+			(uuid "0e241170-eff0-5e2a-a2a7-8278c28cf9aa")
+			(effects
+				(font
+					(size 0.7 0.7)
+					(thickness 0.105)
+				)
+				(justify right)
+			)
+		)
+		(fp_text user "TX2"
+			(at 24 20.32 0)
+			(layer "F.SilkS")
+			(uuid "c39c586e-fd21-5998-808f-b4491494c8bb")
+			(effects
+				(font
+					(size 0.7 0.7)
+					(thickness 0.105)
+				)
+				(justify right)
+			)
+		)
+		(fp_text user "RX2"
+			(at 24 22.86 0)
+			(layer "F.SilkS")
+			(uuid "1148c850-baf3-5d71-b4be-2253f16be12f")
+			(effects
+				(font
+					(size 0.7 0.7)
+					(thickness 0.105)
+				)
+				(justify right)
+			)
+		)
+		(fp_text user "D4"
+			(at 24 25.4 0)
+			(layer "F.SilkS")
+			(uuid "cae805e0-f5ba-56e8-8fd4-e10df6aebbaf")
+			(effects
+				(font
+					(size 0.7 0.7)
+					(thickness 0.105)
+				)
+				(justify right)
+			)
+		)
+		(fp_text user "D2"
+			(at 24 27.94 0)
+			(layer "F.SilkS")
+			(uuid "40ff321e-c0a0-5b6a-9924-adfcf0da3edf")
+			(effects
+				(font
+					(size 0.7 0.7)
+					(thickness 0.105)
+				)
+				(justify right)
+			)
+		)
+		(fp_text user "D15"
+			(at 24 30.48 0)
+			(layer "F.SilkS")
+			(uuid "cd46d371-c4f5-57ad-b6a2-277713183875")
+			(effects
+				(font
+					(size 0.7 0.7)
+					(thickness 0.105)
+				)
+				(justify right)
+			)
+		)
+		(fp_text user "GND"
+			(at 24 33.02 0)
+			(layer "F.SilkS")
+			(uuid "df9778ff-320e-545a-97f1-f78cd8d790f7")
+			(effects
+				(font
+					(size 0.7 0.7)
+					(thickness 0.105)
+				)
+				(justify right)
+			)
+		)
+		(fp_text user "3V3"
+			(at 24 35.56 0)
+			(layer "F.SilkS")
+			(uuid "3b5a1be0-e7a9-5e00-bb5d-e49645ee981e")
+			(effects
+				(font
+					(size 0.7 0.7)
+					(thickness 0.105)
+				)
+				(justify right)
+			)
+		)
+		(pad "1" thru_hole rect
+			(at 0 0)
+			(size 1.7 1.7)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(pintype "no_connect")
+			(uuid "48f95b7b-579a-5311-be97-aa8d36ef817e")
+		)
+		(pad "2" thru_hole circle
+			(at 0 2.54)
+			(size 1.7 1.7)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(pintype "no_connect")
+			(uuid "a058e575-b978-5940-8917-de94317303b1")
+		)
+		(pad "3" thru_hole circle
+			(at 0 5.08)
+			(size 1.7 1.7)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(pintype "no_connect")
+			(uuid "ac9f8063-5d04-5c2c-af73-055b63865be9")
+		)
+		(pad "4" thru_hole circle
+			(at 0 7.62)
+			(size 1.7 1.7)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "/BAT_ADC")
+			(pintype "passive")
+			(uuid "bafebc23-b8aa-5691-8025-21cf71648231")
+		)
+		(pad "5" thru_hole circle
+			(at 0 10.16)
+			(size 1.7 1.7)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(pintype "no_connect")
+			(uuid "c7a48051-f89e-568f-ba23-e763a17d8b07")
+		)
+		(pad "6" thru_hole circle
+			(at 0 12.7)
+			(size 1.7 1.7)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(pintype "no_connect")
+			(uuid "c88b02e1-f7c6-52ca-a652-4e666429862b")
+		)
+		(pad "7" thru_hole circle
+			(at 0 15.24)
+			(size 1.7 1.7)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(pintype "no_connect")
+			(uuid "6d811792-0841-545a-bc09-63ac52713a4a")
+		)
+		(pad "8" thru_hole circle
+			(at 0 17.78)
+			(size 1.7 1.7)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(pintype "no_connect")
+			(uuid "992672a1-f329-598b-9d98-2147c7de9b93")
+		)
+		(pad "9" thru_hole circle
+			(at 0 20.32)
+			(size 1.7 1.7)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(pintype "no_connect")
+			(uuid "acaceb29-4aca-5e09-b8b6-2248fe0bd124")
+		)
+		(pad "10" thru_hole circle
+			(at 0 22.86)
+			(size 1.7 1.7)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(pintype "no_connect")
+			(uuid "50a27aeb-408b-5b98-9151-f46b06ced984")
+		)
+		(pad "11" thru_hole circle
+			(at 0 25.4)
+			(size 1.7 1.7)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(pintype "no_connect")
+			(uuid "94b5bb08-bc1f-53b2-927c-1584b4d67c58")
+		)
+		(pad "12" thru_hole circle
+			(at 0 27.94)
+			(size 1.7 1.7)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(pintype "no_connect")
+			(uuid "bbd56253-d412-508e-a015-46686e572f71")
+		)
+		(pad "13" thru_hole circle
+			(at 0 30.48)
+			(size 1.7 1.7)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(pintype "no_connect")
+			(uuid "be3ca635-54b3-5dfd-930b-8263228e42c4")
+		)
+		(pad "14" thru_hole circle
+			(at 0 33.02)
+			(size 1.7 1.7)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "GND")
+			(pintype "passive")
+			(uuid "1b8f1242-3f18-51d0-83ac-87a3fa3b0917")
+		)
+		(pad "15" thru_hole circle
+			(at 0 35.56)
+			(size 1.7 1.7)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "+5V")
+			(pintype "passive")
+			(uuid "5e090c8e-85fd-5191-9df3-9ff22ae8486d")
+		)
+		(pad "16" thru_hole circle
+			(at 25.4 0)
+			(size 1.7 1.7)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(pintype "no_connect")
+			(uuid "1b2078a4-a5d3-5ef2-bfde-bcd245eb6c13")
+		)
+		(pad "17" thru_hole circle
+			(at 25.4 2.54)
+			(size 1.7 1.7)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "/LED_ROJO")
+			(pintype "passive")
+			(uuid "3b52f622-b654-5116-8091-6bf3015317b3")
+		)
+		(pad "18" thru_hole circle
+			(at 25.4 5.08)
+			(size 1.7 1.7)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(pintype "no_connect")
+			(uuid "7216a628-87a4-5b74-925a-bf46092f052d")
+		)
+		(pad "19" thru_hole circle
+			(at 25.4 7.62)
+			(size 1.7 1.7)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(pintype "no_connect")
+			(uuid "32544217-3ae0-587a-84de-f2d73d133a05")
+		)
+		(pad "20" thru_hole circle
+			(at 25.4 10.16)
+			(size 1.7 1.7)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "/LED_VERDE")
+			(pintype "passive")
+			(uuid "904500d5-1222-55b2-9f01-c9b55e335ad1")
+		)
+		(pad "21" thru_hole circle
+			(at 25.4 12.7)
+			(size 1.7 1.7)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "/MOTOR_PWM")
+			(pintype "passive")
+			(uuid "964e95f6-0545-5826-9007-e8986092a616")
+		)
+		(pad "22" thru_hole circle
+			(at 25.4 15.24)
+			(size 1.7 1.7)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "/ECHO_3V3")
+			(pintype "passive")
+			(uuid "54ede511-be93-563c-bbbc-821763634d10")
+		)
+		(pad "23" thru_hole circle
+			(at 25.4 17.78)
+			(size 1.7 1.7)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "/TRIG")
+			(pintype "passive")
+			(uuid "e18bc45e-1d2b-5fcf-88db-f088ca24344d")
+		)
+		(pad "24" thru_hole circle
+			(at 25.4 20.32)
+			(size 1.7 1.7)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(pintype "no_connect")
+			(uuid "20b7b6ef-f123-58dc-ae4a-fea5762ff15b")
+		)
+		(pad "25" thru_hole circle
+			(at 25.4 22.86)
+			(size 1.7 1.7)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(pintype "no_connect")
+			(uuid "b0942a29-6bf9-5623-a552-52596bd98377")
+		)
+		(pad "26" thru_hole circle
+			(at 25.4 25.4)
+			(size 1.7 1.7)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(pintype "no_connect")
+			(uuid "445ec500-0069-512a-9011-abedc82b1ffe")
+		)
+		(pad "27" thru_hole circle
+			(at 25.4 27.94)
+			(size 1.7 1.7)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(pintype "no_connect")
+			(uuid "98f857d3-ee75-51aa-bf56-13a7d3d1d28e")
+		)
+		(pad "28" thru_hole circle
+			(at 25.4 30.48)
+			(size 1.7 1.7)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(pintype "no_connect")
+			(uuid "3965c570-e804-5843-8555-f9b41d089aa5")
+		)
+		(pad "29" thru_hole circle
+			(at 25.4 33.02)
+			(size 1.7 1.7)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "GND")
+			(pintype "passive")
+			(uuid "a766cf14-7197-5205-adbd-82a60c373981")
+		)
+		(pad "30" thru_hole circle
+			(at 25.4 35.56)
+			(size 1.7 1.7)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "+3V3")
+			(pintype "passive")
+			(uuid "890f8b31-f94b-5f9a-83ca-826c0ce77daf")
+		)
+		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Connector_PinSocket_2.54mm.3dshapes/PinSocket_1x15_P2.54mm_Vertical.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KICAD10_3DMODEL_DIR}/Connector_PinSocket_2.54mm.3dshapes/PinSocket_1x15_P2.54mm_Vertical.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KICAD10_3DMODEL_DIR}/Connector_PinSocket_2.54mm.3dshapes/PinSocket_1x15_P2.54mm_Vertical.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KICAD10_3DMODEL_DIR}/Connector_PinSocket_2.54mm.3dshapes/PinSocket_1x15_P2.54mm_Vertical.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KICAD10_3DMODEL_DIR}/Connector_PinSocket_2.54mm.3dshapes/PinSocket_1x15_P2.54mm_Vertical.step"
+			(offset
+				(xyz 25.4 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KICAD10_3DMODEL_DIR}/Connector_PinSocket_2.54mm.3dshapes/PinSocket_1x15_P2.54mm_Vertical.step"
+			(offset
+				(xyz 25.4 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KICAD10_3DMODEL_DIR}/Connector_PinSocket_2.54mm.3dshapes/PinSocket_1x15_P2.54mm_Vertical.step"
+			(offset
+				(xyz 25.4 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KICAD10_3DMODEL_DIR}/Connector_PinSocket_2.54mm.3dshapes/PinSocket_1x15_P2.54mm_Vertical.step"
+			(offset
+				(xyz 25.4 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KIPRJMOD}/3d/ESP32_DevKit_V1.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "Wearable:R_Axial_DIN0207_P10.16mm"
+		(layer "F.Cu")
+		(uuid "4beb02b0-2eba-56f0-bb83-3aa91c41f259")
+		(at 165.34 118)
+		(descr "Resistencia axial 1/4 W, paso 10.16 mm")
+		(property "Reference" "R2"
+			(at 5.08 0 0)
+			(layer "F.SilkS")
+			(uuid "9a53c592-7e9c-5f90-8139-da2fdfed6fe3")
+			(effects
+				(font
+					(size 0.9 0.9)
+					(thickness 0.135)
+				)
+			)
+		)
+		(property "Value" "1k"
+			(at 4.66 -2 0)
+			(layer "F.Fab")
+			(uuid "1929b298-79ec-5915-8ed0-030af47cc48d")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7fc7be7e-4885-45aa-99d6-571aca71def2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "03513ae2-b4bd-40f8-a75e-93df47aaaef9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(path "/f98ec462-a613-5f47-a015-931083e5b8e8")
+		(sheetfile "wearable_haptico.kicad_sch")
+		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start 1.04 0)
+			(end 1.93 0)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "07da075d-fdec-5f69-9708-ab2d4bba2700")
+		)
+		(fp_line
+			(start 9.12 0)
+			(end 8.23 0)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "bacba483-ead4-53fd-8325-52aa417389ec")
+		)
+		(fp_rect
+			(start 1.93 -1.37)
+			(end 8.23 1.37)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "b50dff5c-5276-5091-86c2-d4db55961b5d")
+		)
+		(fp_rect
+			(start -1.05 -1.5)
+			(end 11.21 1.5)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "01b4977f-0dc1-55d7-af02-da0cfd4758c7")
+		)
+		(fp_rect
+			(start 2.05 -1.25)
+			(end 8.11 1.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "afb4588c-492f-5c83-ac77-fee117e0451a")
+		)
+		(pad "1" thru_hole rect
+			(at 0 0)
+			(size 1.6 1.6)
+			(drill 0.8)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "/ECHO_3V3")
+			(pintype "passive")
+			(uuid "c120fafc-690a-5abe-80cd-edaa46d2283f")
+		)
+		(pad "2" thru_hole circle
+			(at 10.16 0)
+			(size 1.6 1.6)
+			(drill 0.8)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "Net-(R2-Pad2)")
+			(pintype "passive")
+			(uuid "238f8d64-1733-5c67-97f4-81400c5f1fe3")
+		)
+		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "Wearable:R_Axial_DIN0207_P10.16mm"
+		(layer "F.Cu")
+		(uuid "5f2a6649-da51-54b2-9f4c-bae8a9eacf64")
+		(at 152 123.7 -90)
+		(descr "Resistencia axial 1/4 W, paso 10.16 mm")
+		(property "Reference" "R5"
+			(at 5.08 0 270)
+			(layer "F.SilkS")
+			(uuid "3805704a-e26d-5c7d-9f78-d75b90a145ee")
+			(effects
+				(font
+					(size 0.9 0.9)
+					(thickness 0.135)
+				)
+			)
+		)
+		(property "Value" "330"
+			(at 3.8 -2.5 270)
+			(layer "F.Fab")
+			(uuid "5d0e500b-dd5e-5f11-9933-c5cf7a030ed2")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d1d86187-be40-4ebd-81ab-aa69673360a9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e0f4442e-e0a3-458e-855c-365a7677f85b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(path "/1daff643-979f-5451-8ad5-274eaa1f7e10")
+		(sheetfile "wearable_haptico.kicad_sch")
+		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start 1.04 0)
+			(end 1.93 0)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "6a9eca0c-792c-5f57-9064-c5d8109469c4")
+		)
+		(fp_line
+			(start 9.12 0)
+			(end 8.23 0)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "20d5e574-8915-5cb6-aab8-962d55f8d4cf")
+		)
+		(fp_rect
+			(start 1.93 -1.37)
+			(end 8.23 1.37)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "f628b74c-b769-582e-8061-ce4117b1f8fe")
+		)
+		(fp_rect
+			(start -1.05 -1.5)
+			(end 11.21 1.5)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "8dd29b82-11e9-59b3-9922-a9c87e6d3563")
+		)
+		(fp_rect
+			(start 2.05 -1.25)
+			(end 8.11 1.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "6bd1f2a6-0f6e-542a-940e-e21fd5bd21e8")
+		)
+		(pad "1" thru_hole rect
+			(at 0 0 270)
+			(size 1.6 1.6)
+			(drill 0.8)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "/LED_VERDE")
+			(pintype "passive")
+			(uuid "c9afcd9e-ba1b-5f90-998d-422c5719cc1e")
+		)
+		(pad "2" thru_hole circle
+			(at 10.16 0 270)
+			(size 1.6 1.6)
+			(drill 0.8)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "Net-(D2-A)")
+			(pintype "passive")
+			(uuid "36fd8a1a-471a-5204-be6a-a4665d654103")
+		)
+		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "Wearable:TO-92_Inline_Wide"
+		(layer "F.Cu")
+		(uuid "69fcf649-a0cb-553d-87e7-f1c87190b6f0")
+		(at 141.46 138.5)
+		(descr "TO-92 en línea, paso 2.54 mm (2N2222A: E-B-C)")
+		(property "Reference" "Q1"
+			(at 5.54 -3.5 0)
+			(layer "F.SilkS")
+			(uuid "248c716f-f348-5085-9b7e-2b4386290860")
+			(effects
+				(font
+					(size 0.9 0.9)
+					(thickness 0.135)
+				)
+			)
+		)
+		(property "Value" "2N2222A"
+			(at 2.04 4.5 0)
+			(layer "F.Fab")
+			(uuid "a2699ba1-ed6c-5ef0-83fc-1a863532ef9e")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "358a2b12-24d0-42ef-a01c-925fa2eef10a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d1d56104-727a-433b-a847-7d02b2078a50")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(path "/f2102557-fe9d-5bad-b1cc-054ef691cb35")
+		(sheetfile "wearable_haptico.kicad_sch")
+		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start 0.74 1.85)
+			(end 4.34 1.85)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "db164a27-fba7-5f96-93b1-08d35e0dccf2")
+		)
+		(fp_arc
+			(start 0.74 1.85)
+			(mid 2.54 -2.6)
+			(end 4.34 1.85)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "cdc417b1-ecc1-509b-bdbb-5543b302c1e8")
+		)
+		(fp_rect
+			(start -1.46 -2.85)
+			(end 6.54 2.2)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "ce1c7dfe-c69d-570c-a4f1-21241c78dc26")
+		)
+		(fp_text user "E"
+			(at 0 2.9 0)
+			(layer "F.SilkS")
+			(uuid "a94457bd-408b-51d6-a465-bb7d99162c1b")
+			(effects
+				(font
+					(size 0.7 0.7)
+					(thickness 0.105)
+				)
+			)
+		)
+		(fp_text user "B"
+			(at 2.54 2.9 0)
+			(layer "F.SilkS")
+			(uuid "d64e53f1-ee8f-593c-bcf7-f57018749d9b")
+			(effects
+				(font
+					(size 0.7 0.7)
+					(thickness 0.105)
+				)
+			)
+		)
+		(fp_text user "C"
+			(at 5.08 2.9 0)
+			(layer "F.SilkS")
+			(uuid "121f7710-0a2b-5e4c-a3f4-ba5508177064")
+			(effects
+				(font
+					(size 0.7 0.7)
+					(thickness 0.105)
+				)
+			)
+		)
+		(pad "1" thru_hole rect
+			(at 0 0)
+			(size 1.5 2)
+			(drill 0.8)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "GND")
+			(pintype "passive")
+			(uuid "330029a1-781c-5ee6-b5e7-e14962a55158")
+		)
+		(pad "2" thru_hole oval
+			(at 2.54 0)
+			(size 1.5 2)
+			(drill 0.8)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "Net-(Q1-B)")
+			(pintype "passive")
+			(uuid "c2f8d703-d3e4-5e67-afb0-4f77b9290c62")
+		)
+		(pad "3" thru_hole oval
+			(at 5.08 0)
+			(size 1.5 2)
+			(drill 0.8)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "Net-(D1-A)")
+			(pintype "passive")
+			(uuid "4b69dc91-41a1-54cb-97b3-c7c17c3f945c")
+		)
+		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_THT.3dshapes/TO-92_Inline_Wide.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_THT.3dshapes/TO-92_Inline_Wide.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_THT.3dshapes/TO-92_Inline_Wide.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_THT.3dshapes/TO-92_Inline_Wide.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "Wearable:R_Axial_DIN0207_P10.16mm"
+		(layer "F.Cu")
+		(uuid "90f684c3-f226-534e-b842-cc1dfc29e833")
+		(at 175.5 125.84 -90)
+		(descr "Resistencia axial 1/4 W, paso 10.16 mm")
+		(property "Reference" "R3"
+			(at 5.08 0 270)
+			(layer "F.SilkS")
+			(uuid "01752d1c-848e-53dc-90af-62ca01ea16bd")
+			(effects
+				(font
+					(size 0.9 0.9)
+					(thickness 0.135)
+				)
+			)
+		)
+		(property "Value" "1k"
+			(at 7.66 2.3 270)
+			(layer "F.Fab")
+			(uuid "a0ec6f3f-f32f-5bb8-b35a-70abb3057c35")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "51ea0fc8-7d63-47df-b017-770276df7efb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "93e6b075-c8ae-4cb2-8cc5-f68387dbbc48")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(path "/1e3c3137-6bbe-588f-85ff-b7d8b76714cd")
+		(sheetfile "wearable_haptico.kicad_sch")
+		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start 1.04 0)
+			(end 1.93 0)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "e4953b40-7299-5f7e-9c32-00b251dee988")
+		)
+		(fp_line
+			(start 9.12 0)
+			(end 8.23 0)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "f1a73a10-e2a5-52ae-841b-1dd73797de5f")
+		)
+		(fp_rect
+			(start 1.93 -1.37)
+			(end 8.23 1.37)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "fa926276-519c-5b5f-9bd7-b32b862f1457")
+		)
+		(fp_rect
+			(start -1.05 -1.5)
+			(end 11.21 1.5)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "eb406f87-286b-5c3b-aec4-40837211184d")
+		)
+		(fp_rect
+			(start 2.05 -1.25)
+			(end 8.11 1.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "da4f1e44-c8cb-5aba-a12d-73e7394c31fb")
+		)
+		(pad "1" thru_hole rect
+			(at 0 0 270)
+			(size 1.6 1.6)
+			(drill 0.8)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "Net-(R2-Pad2)")
+			(pintype "passive")
+			(uuid "689b7eb1-f227-53ac-acee-18dc6f687391")
+		)
+		(pad "2" thru_hole circle
+			(at 10.16 0 270)
+			(size 1.6 1.6)
+			(drill 0.8)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "GND")
+			(pintype "passive")
+			(uuid "0c82f157-0f1f-51da-bcbb-0b78cf27908d")
+		)
+		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "Wearable:D_DO-35_P7.62mm"
+		(layer "F.Cu")
+		(uuid "95295b3a-709d-5900-9a1c-d9cfada6c545")
+		(at 168 146.56 90)
+		(descr "Diodo DO-35 (1N4148), paso 7.62 mm. Pad 1 = cátodo (franja)")
+		(property "Reference" "D1"
+			(at 3.81 -2.1 90)
+			(layer "F.SilkS")
+			(uuid "0eb7258a-2032-5089-92a3-8bf69f026f71")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+			)
+		)
+		(property "Value" "1N4148"
+			(at 6.06 2.1 90)
+			(layer "F.Fab")
+			(uuid "e1b9634c-ed8b-5850-b36b-7602a26b7ec8")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a973e2a4-3688-4c40-9841-a0a8cdc353bf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "36df4ebd-9c42-4f52-9ea8-0d1ff5aca6d2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(path "/862cb3e1-bac8-57dd-8258-4d2c9384eddc")
+		(sheetfile "wearable_haptico.kicad_sch")
+		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start 2.3 -1.12)
+			(end 2.3 1.12)
+			(stroke
+				(width 0.3)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "c99f1edf-2f32-5605-ab6e-8d9a208a497e")
+		)
+		(fp_line
+			(start 6.58 0)
+			(end 5.93 0)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "16f55992-bdd4-5ada-b698-dd5920a705a3")
+		)
+		(fp_line
+			(start 1.04 0)
+			(end 1.69 0)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "efa83ff5-d79a-513d-b66c-2c8eeb819c96")
+		)
+		(fp_rect
+			(start 1.69 -1.12)
+			(end 5.93 1.12)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "6608e7dc-3292-51a1-9315-4a77d7102232")
+		)
+		(fp_rect
+			(start -1.05 -1.4)
+			(end 8.67 1.4)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "ab65b58a-462b-5b9b-b379-9f32064c8cae")
+		)
+		(pad "1" thru_hole rect
+			(at 0 0 90)
+			(size 1.6 1.6)
+			(drill 0.8)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "+3V3")
+			(pintype "passive")
+			(uuid "10d5af12-29f1-5353-895f-da6c2008b6f0")
+		)
+		(pad "2" thru_hole circle
+			(at 7.62 0 90)
+			(size 1.6 1.6)
+			(drill 0.8)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "Net-(D1-A)")
+			(pintype "passive")
+			(uuid "23db3350-eac7-5771-a83d-8f6f1a6f98ce")
+		)
+		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Diode_THT.3dshapes/D_DO-35_SOD27_P7.62mm_Horizontal.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KICAD10_3DMODEL_DIR}/Diode_THT.3dshapes/D_DO-35_SOD27_P7.62mm_Horizontal.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KICAD10_3DMODEL_DIR}/Diode_THT.3dshapes/D_DO-35_SOD27_P7.62mm_Horizontal.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KICAD10_3DMODEL_DIR}/Diode_THT.3dshapes/D_DO-35_SOD27_P7.62mm_Horizontal.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "Wearable:MountingHole_3.2mm_M3"
+		(layer "F.Cu")
+		(uuid "9f6457dc-8b72-5309-9d18-edb832c89f95")
+		(at 181.5 103.5)
+		(descr "Agujero de montaje M3 sin metalizar")
+		(property "Reference" "H2"
+			(at 0 -4.2 0)
+			(layer "F.Fab")
+			(uuid "bdf43aa5-2c9b-5058-aef2-e002753f21be")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+			)
+		)
+		(property "Value" "M3"
+			(at 0 4.2 0)
+			(layer "F.Fab")
+			(uuid "363975d7-692d-573c-bda6-5273c4ddd314")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9f9b4c83-74cf-4083-ace4-e00c1503ab12")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "92fcc5d8-45b2-4d43-86b8-16533d508f58")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_circle
+			(center 0 0)
+			(end 3.2 0)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(fill no)
+			(layer "Cmts.User")
+			(uuid "543fe801-5c69-566e-aeec-89228a6df6e0")
+		)
+		(fp_rect
+			(start -3.45 -3.45)
+			(end 3.45 3.45)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "f059b6d2-f8ee-5d31-93ea-6c7a689b7265")
+		)
+		(pad "" np_thru_hole circle
+			(at 0 0)
+			(size 3.2 3.2)
+			(drill 3.2)
+			(layers "*.Cu" "*.Mask")
+			(uuid "17b21942-bb30-5acb-a11e-3a2289a1c589")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "Wearable:MountingHole_3.2mm_M3"
+		(layer "F.Cu")
+		(uuid "a30ea83f-93cb-5bae-80fe-d3756d464805")
+		(at 89.5 103.5)
+		(descr "Agujero de montaje M3 sin metalizar")
+		(property "Reference" "H1"
+			(at 0 -4.2 0)
+			(layer "F.Fab")
+			(uuid "2348e526-c09b-5fa7-9639-c2b476937291")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+			)
+		)
+		(property "Value" "M3"
+			(at 0 4.2 0)
+			(layer "F.Fab")
+			(uuid "ff48acae-8508-5e3c-9a60-0fdf1a3ffcaf")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c09a1d32-b30f-4779-acfb-28e46e0c029d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a4a52e75-d3f6-4033-930c-352ffa15bf96")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_circle
+			(center 0 0)
+			(end 3.2 0)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(fill no)
+			(layer "Cmts.User")
+			(uuid "46d93913-ed1a-5ed7-97c2-cd6880769f51")
+		)
+		(fp_rect
+			(start -3.45 -3.45)
+			(end 3.45 3.45)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "7e29ad42-e24a-5c2c-b8d0-31763f96db20")
+		)
+		(pad "" np_thru_hole circle
+			(at 0 0)
+			(size 3.2 3.2)
+			(drill 3.2)
+			(layers "*.Cu" "*.Mask")
+			(uuid "2da333e6-c6e4-5f04-ba5f-ffe8cd1788a9")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "Wearable:R_Axial_DIN0207_P10.16mm"
+		(layer "F.Cu")
+		(uuid "accf625e-1edc-599f-9d9b-bf4b314e358e")
+		(at 172 131.32 90)
+		(descr "Resistencia axial 1/4 W, paso 10.16 mm")
+		(property "Reference" "R1"
+			(at 5.08 0 90)
+			(layer "F.SilkS")
+			(uuid "65816e1d-9058-5788-848f-da5f2a2cb94d")
+			(effects
+				(font
+					(size 0.9 0.9)
+					(thickness 0.135)
+				)
+			)
+		)
+		(property "Value" "1k"
+			(at 5.08 -2.5 90)
+			(layer "F.Fab")
+			(uuid "2c67e424-1d04-5528-ab2e-012288310f97")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4e473ad3-623c-4a4a-886b-f73ff11913ed")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d11a1333-0588-40db-af12-a18fa30c1dc0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(path "/45dee8ec-0335-5197-9569-8b9343fd9300")
+		(sheetfile "wearable_haptico.kicad_sch")
+		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start 9.12 0)
+			(end 8.23 0)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "2abf0548-05af-57f9-bfdf-abdbc4621d20")
+		)
+		(fp_line
+			(start 1.04 0)
+			(end 1.93 0)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "41d12cfc-e996-5659-ade7-15c609159dfa")
+		)
+		(fp_rect
+			(start 1.93 -1.37)
+			(end 8.23 1.37)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "8fce480e-f83a-570b-98f5-3cb9fe3591dc")
+		)
+		(fp_rect
+			(start -1.05 -1.5)
+			(end 11.21 1.5)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "e4d82a08-94f7-5228-89c3-080ae537623e")
+		)
+		(fp_rect
+			(start 2.05 -1.25)
+			(end 8.11 1.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "2b704885-744a-5e7f-ad7f-33cf8498551b")
+		)
+		(pad "1" thru_hole rect
+			(at 0 0 90)
+			(size 1.6 1.6)
+			(drill 0.8)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "/ECHO_5V")
+			(pintype "passive")
+			(uuid "4e123169-8352-57e3-af90-e5e5fcbb5e69")
+		)
+		(pad "2" thru_hole circle
+			(at 10.16 0 90)
+			(size 1.6 1.6)
+			(drill 0.8)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "/ECHO_3V3")
+			(pintype "passive")
+			(uuid "b6b32b13-264e-523d-a0ee-4031e88f1593")
+		)
+		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "Wearable:R_Axial_DIN0207_P10.16mm"
+		(layer "F.Cu")
+		(uuid "b7407d0b-a8ce-52d6-9d28-3178893ffaab")
+		(at 94 118.62)
+		(descr "Resistencia axial 1/4 W, paso 10.16 mm")
+		(property "Reference" "R7"
+			(at 5.08 0 0)
+			(layer "F.SilkS")
+			(uuid "003bbef6-b131-5ede-abb6-e90fe9fc0458")
+			(effects
+				(font
+					(size 0.9 0.9)
+					(thickness 0.135)
+				)
+			)
+		)
+		(property "Value" "100k"
+			(at 5 -2.12 0)
+			(layer "F.Fab")
+			(uuid "6ec27509-7a00-57ef-8ace-93a227df00da")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "81db41c5-55c4-4b51-9ae6-587939feed01")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d586148f-3018-4ac4-aba0-420798e2147b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(path "/d1d1eebb-2c34-532a-a835-73b972b0774d")
+		(sheetfile "wearable_haptico.kicad_sch")
+		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start 1.04 0)
+			(end 1.93 0)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "6c539b4a-3ea7-55e0-a24e-41564951ecf0")
+		)
+		(fp_line
+			(start 9.12 0)
+			(end 8.23 0)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "b842bc7d-53f3-55db-b6cb-7534ef1c1b6e")
+		)
+		(fp_rect
+			(start 1.93 -1.37)
+			(end 8.23 1.37)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "834d261f-605a-5ec9-b748-9df05316c2e4")
+		)
+		(fp_rect
+			(start -1.05 -1.5)
+			(end 11.21 1.5)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "4e42c685-3b1b-597b-885b-bba182172a5d")
+		)
+		(fp_rect
+			(start 2.05 -1.25)
+			(end 8.11 1.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "43bcf813-1053-53ff-aa6f-5e5fd9222bcd")
+		)
+		(pad "1" thru_hole rect
+			(at 0 0)
+			(size 1.6 1.6)
+			(drill 0.8)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "/BAT+")
+			(pintype "passive")
+			(uuid "3f7aa368-284f-50ec-b91b-26f98f4553e5")
+		)
+		(pad "2" thru_hole circle
+			(at 10.16 0)
+			(size 1.6 1.6)
+			(drill 0.8)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "/BAT_ADC")
+			(pintype "passive")
+			(uuid "20da44b7-53b9-5e88-9625-fbde6cb0cdb4")
+		)
+		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "Wearable:Bateria_Header_1x03"
+		(layer "F.Cu")
+		(uuid "d7071a9b-4db3-5935-8218-862a3ce73b2a")
+		(at 90 127)
+		(descr "Entrada de batería: 1 = 5 V (salida MT3608), 2 = BAT+ (medición), 3 = GND")
+		(property "Reference" "J5"
+			(at 0 8 0)
+			(layer "F.SilkS")
+			(uuid "75e9ece9-ac57-5a49-940b-b2e8f98b3988")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+			)
+		)
+		(property "Value" "Bateria"
+			(at 0 10 0)
+			(layer "F.Fab")
+			(uuid "83cb2da3-f0d9-5fe0-a626-4bb32c3c406f")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c633439c-311e-4fc8-b8c5-c20cef74b53d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a1de7b36-d1be-4d39-817c-7d68da4fba87")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(path "/88299f9a-41e9-5d1a-98aa-50d02eea2960")
+		(sheetfile "wearable_haptico.kicad_sch")
+		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_rect
+			(start -1.33 -1.33)
+			(end 1.33 6.41)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "34321ec5-9914-5aac-bb68-1fbd5ce7727a")
+		)
+		(fp_rect
+			(start -1.8 -1.8)
+			(end 1.8 6.88)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "b1ff57b9-9221-5ee7-9eaa-450901cd3e97")
+		)
+		(fp_text user "BATERÍA"
+			(at 0 -2.5 0)
+			(layer "F.SilkS")
+			(uuid "15072af9-1492-5172-a3c1-95b9dd5aa546")
+			(effects
+				(font
+					(size 0.7 0.7)
+					(thickness 0.105)
+				)
+			)
+		)
+		(fp_text user "5V"
+			(at 1.9 0 0)
+			(layer "F.SilkS")
+			(uuid "fea21e66-ac0e-549c-aa47-423c31538579")
+			(effects
+				(font
+					(size 0.6 0.6)
+					(thickness 0.09)
+				)
+				(justify left)
+			)
+		)
+		(fp_text user "BAT+"
+			(at 1.9 2.54 0)
+			(layer "F.SilkS")
+			(uuid "9bbb058f-1a1a-58c9-9150-7f640e148aca")
+			(effects
+				(font
+					(size 0.6 0.6)
+					(thickness 0.09)
+				)
+				(justify left)
+			)
+		)
+		(fp_text user "GND"
+			(at 1.9 5.08 0)
+			(layer "F.SilkS")
+			(uuid "23fed87e-c377-5ff4-bed1-4745902e9eed")
+			(effects
+				(font
+					(size 0.6 0.6)
+					(thickness 0.09)
+				)
+				(justify left)
+			)
+		)
+		(pad "1" thru_hole rect
+			(at 0 0)
+			(size 1.7 1.7)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "+5V")
+			(pintype "passive")
+			(uuid "236de720-f554-5ea4-b6ee-fdfdc9c3f1ae")
+		)
+		(pad "2" thru_hole oval
+			(at 0 2.54)
+			(size 1.7 1.7)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "/BAT+")
+			(pintype "passive")
+			(uuid "c7945e7b-c51b-5309-abb2-5869a931f224")
+		)
+		(pad "3" thru_hole oval
+			(at 0 5.08)
+			(size 1.7 1.7)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "GND")
+			(pintype "passive")
+			(uuid "3d2be79f-2ee1-5c24-9c2e-cb825400732b")
+		)
+		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x03_P2.54mm_Vertical.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x03_P2.54mm_Vertical.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x03_P2.54mm_Vertical.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x03_P2.54mm_Vertical.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "Wearable:R_Axial_DIN0207_P10.16mm"
+		(layer "F.Cu")
+		(uuid "dc8c16f8-a581-5bba-916a-4e543d31c4f3")
+		(at 160 123.7 -90)
+		(descr "Resistencia axial 1/4 W, paso 10.16 mm")
+		(property "Reference" "R6"
+			(at 5.08 0 270)
+			(layer "F.SilkS")
+			(uuid "495546b4-63e9-52fe-9088-f199925a6d53")
+			(effects
+				(font
+					(size 0.9 0.9)
+					(thickness 0.135)
+				)
+			)
+		)
+		(property "Value" "330"
+			(at 3.8 -2.5 270)
+			(layer "F.Fab")
+			(uuid "650e7fec-f09a-5764-adea-f7e83ae812f7")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a7b6f06a-eabe-4f84-95cb-6cabcee76906")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "08244329-f557-4275-b888-a049aa0a6aeb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(path "/38b02439-fdb0-57ca-b785-f4f1ba5f89d2")
+		(sheetfile "wearable_haptico.kicad_sch")
+		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start 1.04 0)
+			(end 1.93 0)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "7dbf44bf-20d6-5132-a113-d19d7f8f1270")
+		)
+		(fp_line
+			(start 9.12 0)
+			(end 8.23 0)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "cd7f56e6-df3a-5945-bcbc-cd23602b987e")
+		)
+		(fp_rect
+			(start 1.93 -1.37)
+			(end 8.23 1.37)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "0472c163-8f40-5c0a-b5dc-365a628cb10a")
+		)
+		(fp_rect
+			(start -1.05 -1.5)
+			(end 11.21 1.5)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "ae1ffa3f-f5d2-56b1-b4b0-e8f8ab7ccc5a")
+		)
+		(fp_rect
+			(start 2.05 -1.25)
+			(end 8.11 1.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "0817b8f1-95aa-5579-97ca-a7ba41e431eb")
+		)
+		(pad "1" thru_hole rect
+			(at 0 0 270)
+			(size 1.6 1.6)
+			(drill 0.8)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "/LED_ROJO")
+			(pintype "passive")
+			(uuid "62c729af-1b55-5cec-88aa-3e754b3cd16d")
+		)
+		(pad "2" thru_hole circle
+			(at 10.16 0 270)
+			(size 1.6 1.6)
+			(drill 0.8)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "Net-(D3-A)")
+			(pintype "passive")
+			(uuid "fa4ff753-8a1b-51d9-80f5-8d6d384fe301")
+		)
+		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "Wearable:Motor_Header_1x02"
+		(layer "F.Cu")
+		(uuid "e204baa1-b24e-596b-aa2b-731e3dffac1f")
+		(at 176.5 146.56 180)
+		(descr "Conector 1x02 paso 2.54 para el motor vibrador")
+		(property "Reference" "M1"
+			(at -2.6 1.27 180)
+			(layer "F.SilkS")
+			(uuid "5ff3baf0-42ae-5a3d-b01f-34f92b20a5cf")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+			)
+		)
+		(property "Value" "Motor vibrador 3V"
+			(at 0 5.2 180)
+			(layer "F.Fab")
+			(uuid "0211f482-94b3-5a99-b6c8-6ff90196a2af")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "db035e31-f181-4ae5-a4ae-63a64ce892c8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "957c5f7e-a5cc-40c0-a630-e523e2b45ca1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(path "/69a9d26f-2da0-5a0b-9f0f-f9855ae3fbee")
+		(sheetfile "wearable_haptico.kicad_sch")
+		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_rect
+			(start -1.33 -1.33)
+			(end 1.33 3.87)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "cdf3feac-5a39-5f45-84ac-0c7c9959cdeb")
+		)
+		(fp_rect
+			(start -1.8 -3.3)
+			(end 2.9 4.34)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "fe634189-7475-5c14-8d11-9f49b49f00ae")
+		)
+		(fp_text user "-"
+			(at 2.3 2.54 180)
+			(layer "F.SilkS")
+			(uuid "890b7a68-bcf6-55c0-82b4-4191dbef4522")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(fp_text user "+"
+			(at 2.3 0 180)
+			(layer "F.SilkS")
+			(uuid "cf931536-161c-5518-b9d5-097fbf4c8c99")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(fp_text user "MOTOR"
+			(at 0 -2.5 180)
+			(layer "F.SilkS")
+			(uuid "a4f28b8c-7caa-513c-a3c8-19d49687b1e0")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+			)
+		)
+		(pad "1" thru_hole rect
+			(at 0 0 180)
+			(size 1.7 1.7)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "+3V3")
+			(pintype "passive")
+			(uuid "58ccd303-6232-5077-a2e3-eb48c5791df0")
+		)
+		(pad "2" thru_hole oval
+			(at 0 2.54 180)
+			(size 1.7 1.7)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "Net-(D1-A)")
+			(pintype "passive")
+			(uuid "b102b787-dd77-56c6-b941-0665f8345c52")
+		)
+		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x02_P2.54mm_Vertical.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x02_P2.54mm_Vertical.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x02_P2.54mm_Vertical.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x02_P2.54mm_Vertical.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "Wearable:R_Axial_DIN0207_P10.16mm"
+		(layer "F.Cu")
+		(uuid "e4a88589-45ec-5158-b3a7-5c6e7795ca9d")
+		(at 144 123.7 -90)
+		(descr "Resistencia axial 1/4 W, paso 10.16 mm")
+		(property "Reference" "R4"
+			(at 5.08 0 270)
+			(layer "F.SilkS")
+			(uuid "8e6b4e3f-4566-5db7-b441-4801bef36c04")
+			(effects
+				(font
+					(size 0.9 0.9)
+					(thickness 0.135)
+				)
+			)
+		)
+		(property "Value" "1k"
+			(at 3.8 -2 270)
+			(layer "F.Fab")
+			(uuid "f91494f2-8448-5ca7-bf9d-2f25a92e8ad4")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "97449bca-bee3-4c7f-a885-772ec6112b12")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "eda5d3f3-27bb-4177-89ec-4bed8709243b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(path "/8b724d12-4dbd-5466-8ee8-609537e53a24")
+		(sheetfile "wearable_haptico.kicad_sch")
+		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start 1.04 0)
+			(end 1.93 0)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "77ad89fe-89c2-5a55-9d9b-1ce3c4559e57")
+		)
+		(fp_line
+			(start 9.12 0)
+			(end 8.23 0)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "35c321c1-39a9-5efa-9bf2-74f358716fe8")
+		)
+		(fp_rect
+			(start 1.93 -1.37)
+			(end 8.23 1.37)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "3c54d692-5a40-5f23-b3cd-03da0f5e6073")
+		)
+		(fp_rect
+			(start -1.05 -1.5)
+			(end 11.21 1.5)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "813291a0-c05e-5349-8f5f-f55c3c5b17df")
+		)
+		(fp_rect
+			(start 2.05 -1.25)
+			(end 8.11 1.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "8c90fa48-b54d-54cf-a19f-cdc9176c4472")
+		)
+		(pad "1" thru_hole rect
+			(at 0 0 270)
+			(size 1.6 1.6)
+			(drill 0.8)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "/MOTOR_PWM")
+			(pintype "passive")
+			(uuid "15aea303-c225-5d10-858b-0048da608e25")
+		)
+		(pad "2" thru_hole circle
+			(at 10.16 0 270)
+			(size 1.6 1.6)
+			(drill 0.8)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "Net-(Q1-B)")
+			(pintype "passive")
+			(uuid "f08c47ec-716d-5d3c-bfc3-0bc1f2603f4a")
+		)
+		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "Wearable:C_Disc_D3.0mm_P2.50mm"
+		(layer "F.Cu")
+		(uuid "ed1b27c8-dd0b-50d0-bbe6-4cf86ba0b2c6")
+		(at 172 146.56 90)
+		(descr "Condensador cerámico disco, paso 2.5 mm")
+		(property "Reference" "C1"
+			(at 1.25 -2 90)
+			(layer "F.SilkS")
+			(uuid "a3d58b2b-cb74-54c4-ba30-d212c2f1c892")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+			)
+		)
+		(property "Value" "100nF"
+			(at -1.94 0 0)
+			(layer "F.Fab")
+			(uuid "e46b0971-a554-5fe4-a84c-17b31659ba1e")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2bb0b846-556d-4b5a-a7fc-65638544e589")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d21f65f6-ba29-4be4-b83b-b140e779e170")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(path "/d17d9eb3-7fd9-505b-8e3c-e428cbb5ff42")
+		(sheetfile "wearable_haptico.kicad_sch")
+		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_rect
+			(start -0.37 -1)
+			(end 2.87 1)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "b1ad0e97-e7a3-54bf-8c80-de3b6b20aa1f")
+		)
+		(fp_rect
+			(start -1.05 -1.25)
+			(end 3.55 1.25)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "c6c64c92-a202-5342-b60e-7bfadfc13ec4")
+		)
+		(pad "1" thru_hole rect
+			(at 0 0 90)
+			(size 1.6 1.6)
+			(drill 0.8)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "+3V3")
+			(pintype "passive")
+			(uuid "bd6b2655-02f6-5035-bf9a-d997c93094b5")
+		)
+		(pad "2" thru_hole circle
+			(at 2.5 0 90)
+			(size 1.6 1.6)
+			(drill 0.8)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "Net-(D1-A)")
+			(pintype "passive")
+			(uuid "12d832cd-6011-5111-a83e-f0b49164aebc")
+		)
+		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Disc_D3.0mm_W1.6mm_P2.50mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Disc_D3.0mm_W1.6mm_P2.50mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Disc_D3.0mm_W1.6mm_P2.50mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Disc_D3.0mm_W1.6mm_P2.50mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(gr_rect
+		(start 86 100)
+		(end 185 158)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "f4efa2b6-0ebd-5bb4-8ff1-a2415edf3b9f")
+	)
+	(gr_text "Pistas solo en B.Cu"
+		(at 140 157.2 0)
+		(layer "F.SilkS")
+		(uuid "28189b22-7f05-4433-9913-3ff0c0d78a3d")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.09)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "VERDE=ON"
+		(at 150.3 142.6 0)
+		(layer "F.SilkS")
+		(uuid "f1c7f662-42d3-4bf5-ba28-9cb9581b6300")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.105)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "ROJO=OFF"
+		(at 158.3 142.6 0)
+		(layer "F.SilkS")
+		(uuid "0f89176e-76b4-4a32-9a48-dd696e6a46e4")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.105)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "UNAL - Taller de Ing. Electrónica - 2026"
+		(at 140 155.8 0)
+		(layer "F.SilkS")
+		(uuid "9341f273-5ce8-404c-bbd0-340743b2e915")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "WEARABLE HÁPTICO v2.0"
+		(at 140 153.6 0)
+		(layer "F.SilkS")
+		(uuid "6c358a99-9665-4287-8f99-ecd30deda326")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left)
+		)
+	)
+	(segment
+		(start 90 127)
+		(end 88 127)
+		(width 0.8)
+		(layer "B.Cu")
+		(net "+5V")
+		(uuid "0b3558d1-84ab-4a7d-8ce8-a4a7d7c5b92d")
+	)
+	(segment
+		(start 110 150)
+		(end 183 150)
+		(width 0.8)
+		(layer "B.Cu")
+		(net "+5V")
+		(uuid "2530044d-0716-418f-9beb-507dbefc6d32")
+	)
+	(segment
+		(start 88 150)
+		(end 110 150)
+		(width 0.8)
+		(layer "B.Cu")
+		(net "+5V")
+		(uuid "605b8a57-d462-4f90-954a-b76fa971ab78")
+	)
+	(segment
+		(start 88 127)
+		(end 88 150)
+		(width 0.8)
+		(layer "B.Cu")
+		(net "+5V")
+		(uuid "69151773-8bd5-4ee4-b3a9-fdcc9601d625")
+	)
+	(segment
+		(start 183 150)
+		(end 183 126.24)
+		(width 0.8)
+		(layer "B.Cu")
+		(net "+5V")
+		(uuid "73a3d86a-ec3b-4411-b2df-51808e136b2c")
+	)
+	(segment
+		(start 183 126.24)
+		(end 179 126.24)
+		(width 0.8)
+		(layer "B.Cu")
+		(net "+5V")
+		(uuid "7c237d9f-37b4-4e90-a2c8-1a0b7edff5b6")
+	)
+	(segment
+		(start 110 150)
+		(end 110 146.56)
+		(width 0.8)
+		(layer "B.Cu")
+		(net "+5V")
+		(uuid "90f34f6f-06de-4ad6-8945-07916f779b34")
+	)
+	(segment
+		(start 135.4 128.78)
+		(end 179 128.78)
+		(width 0.6)
+		(layer "B.Cu")
+		(net "/TRIG")
+		(uuid "bf218725-16aa-474b-872d-bb2c28edaf59")
+	)
+	(segment
+		(start 172 131.32)
+		(end 179 131.32)
+		(width 0.6)
+		(layer "B.Cu")
+		(net "/ECHO_5V")
+		(uuid "7f2117e0-a745-4cd3-abbd-18b04ad753df")
+	)
+	(segment
+		(start 135.4 144.02)
+		(end 138.5 144.02)
+		(width 0.8)
+		(layer "B.Cu")
+		(net "GND")
+		(uuid "12f71c33-94f8-4128-b3cc-70cdf4111156")
+	)
+	(segment
+		(start 97 144.02)
+		(end 110 144.02)
+		(width 0.8)
+		(layer "B.Cu")
+		(net "GND")
+		(uuid "133177a1-95a2-45c3-ad1b-b676c0e8e07f")
+	)
+	(segment
+		(start 138.5 144.02)
+		(end 138.5 131.3)
+		(width 0.8)
+		(layer "B.Cu")
+		(net "GND")
+		(uuid "1c4cc9d9-d7e0-4ae4-bda5-52446d423e83")
+	)
+	(segment
+		(start 141.46 138.5)
+		(end 141.46 131.3)
+		(width 0.8)
+		(layer "B.Cu")
+		(net "GND")
+		(uuid "7394cd7b-b6ad-4ca2-a415-181370a9fa43")
+	)
+	(segment
+		(start 154.54 138.5)
+		(end 154.54 131.3)
+		(width 0.8)
+		(layer "B.Cu")
+		(net "GND")
+		(uuid "7f74faab-6621-4272-9450-9ee8a1b7d5ae")
+	)
+	(segment
+		(start 94 122.5)
+		(end 97 122.5)
+		(width 0.8)
+		(layer "B.Cu")
+		(net "GND")
+		(uuid "90ea1a48-03d1-410c-9a9c-cf03983a40c4")
+	)
+	(segment
+		(start 165.5 131.3)
+		(end 165.5 136)
+		(width 0.8)
+		(layer "B.Cu")
+		(net "GND")
+		(uuid "9426fc47-9bdf-481e-a601-959d76ce7fa2")
+	)
+	(segment
+		(start 97 132.08)
+		(end 97 144.02)
+		(width 0.8)
+		(layer "B.Cu")
+		(net "GND")
+		(uuid "9d42b6fa-2fca-48b4-a7df-fadf2e3573cf")
+	)
+	(segment
+		(start 110 144.02)
+		(end 135.4 144.02)
+		(width 0.8)
+		(layer "B.Cu")
+		(net "GND")
+		(uuid "a356ebdc-926a-4e8f-a367-04dee5c637c2")
+	)
+	(segment
+		(start 97 122.5)
+		(end 97 132.08)
+		(width 0.8)
+		(layer "B.Cu")
+		(net "GND")
+		(uuid "a7fa127b-6af8-42d8-8c15-1ff4a3241852")
+	)
+	(segment
+		(start 162.54 138.5)
+		(end 162.54 131.3)
+		(width 0.8)
+		(layer "B.Cu")
+		(net "GND")
+		(uuid "c99a96db-0f28-45e8-9518-77c5d10a2e4f")
+	)
+	(segment
+		(start 90 132.08)
+		(end 97 132.08)
+		(width 0.8)
+		(layer "B.Cu")
+		(net "GND")
+		(uuid "ca51f5e1-fe3b-475f-b47d-b7b4bb5bd7fe")
+	)
+	(segment
+		(start 179 136)
+		(end 179 133.86)
+		(width 0.8)
+		(layer "B.Cu")
+		(net "GND")
+		(uuid "dce3dc05-5443-4914-b27c-d9dca96fdd3e")
+	)
+	(segment
+		(start 138.5 131.3)
+		(end 165.5 131.3)
+		(width 0.8)
+		(layer "B.Cu")
+		(net "GND")
+		(uuid "de72f0a6-ec4d-4c66-a3b1-90151c17a74d")
+	)
+	(segment
+		(start 165.5 136)
+		(end 179 136)
+		(width 0.8)
+		(layer "B.Cu")
+		(net "GND")
+		(uuid "e895b028-9591-47ba-8f5a-b9b327fe4119")
+	)
+	(segment
+		(start 152 133.86)
+		(end 152 138.5)
+		(width 0.6)
+		(layer "B.Cu")
+		(net "Net-(D2-A)")
+		(uuid "b508e4bf-5021-41ce-94af-f1d6611b31ac")
+	)
+	(segment
+		(start 160 133.86)
+		(end 160 138.5)
+		(width 0.6)
+		(layer "B.Cu")
+		(net "Net-(D3-A)")
+		(uuid "87e34a63-8a65-4b9d-b6d1-6161200fe362")
+	)
+	(segment
+		(start 104.16 118.62)
+		(end 110 118.62)
+		(width 0.6)
+		(layer "B.Cu")
+		(net "/BAT_ADC")
+		(uuid "2412d57a-9c7b-4997-a3f4-9e172a1187f2")
+	)
+	(segment
+		(start 104.16 118.62)
+		(end 104.16 122.5)
+		(width 0.6)
+		(layer "B.Cu")
+		(net "/BAT_ADC")
+		(uuid "c2ecba60-087e-44ce-a407-5886e438d652")
+	)
+	(segment
+		(start 160 113.54)
+		(end 160 123.7)
+		(width 0.6)
+		(layer "B.Cu")
+		(net "/LED_ROJO")
+		(uuid "60547ed8-a84a-41fb-a484-a7b5cfdddd78")
+	)
+	(segment
+		(start 135.4 113.54)
+		(end 160 113.54)
+		(width 0.6)
+		(layer "B.Cu")
+		(net "/LED_ROJO")
+		(uuid "c860ae90-656d-486b-8e61-32acb3b394cb")
+	)
+	(segment
+		(start 152 121.16)
+		(end 152 123.7)
+		(width 0.6)
+		(layer "B.Cu")
+		(net "/LED_VERDE")
+		(uuid "3ac7f5b3-d180-43c1-9850-9066ccacfdb3")
+	)
+	(segment
+		(start 135.4 121.16)
+		(end 152 121.16)
+		(width 0.6)
+		(layer "B.Cu")
+		(net "/LED_VERDE")
+		(uuid "9dbb308e-e0e6-4efc-963c-ddac46c15e51")
+	)
+	(segment
+		(start 135.4 123.7)
+		(end 144 123.7)
+		(width 0.6)
+		(layer "B.Cu")
+		(net "/MOTOR_PWM")
+		(uuid "235a8918-55a2-4eb1-9929-de10f03db019")
+	)
+	(segment
+		(start 164 118)
+		(end 165.34 118)
+		(width 0.6)
+		(layer "B.Cu")
+		(net "/ECHO_3V3")
+		(uuid "01d01ad1-625c-4f20-9794-543aefb38c42")
+	)
+	(segment
+		(start 164 121.16)
+		(end 172 121.16)
+		(width 0.6)
+		(layer "B.Cu")
+		(net "/ECHO_3V3")
+		(uuid "6afd4a13-1b99-4bf9-af05-682f2dd592ff")
+	)
+	(segment
+		(start 135.4 126.24)
+		(end 164 126.24)
+		(width 0.6)
+		(layer "B.Cu")
+		(net "/ECHO_3V3")
+		(uuid "703dc3b4-25ee-4a17-a6fe-2ba3b480a0bc")
+	)
+	(segment
+		(start 164 126.24)
+		(end 164 118)
+		(width 0.6)
+		(layer "B.Cu")
+		(net "/ECHO_3V3")
+		(uuid "ad0a90d6-3a10-46d2-a6cd-36f30bc7c54c")
+	)
+	(segment
+		(start 135.4 146.56)
+		(end 176.5 146.56)
+		(width 0.8)
+		(layer "B.Cu")
+		(net "+3V3")
+		(uuid "d84487ae-2271-4172-8d38-866f402db551")
+	)
+	(segment
+		(start 175.5 118)
+		(end 175.5 125.84)
+		(width 0.6)
+		(layer "B.Cu")
+		(net "Net-(R2-Pad2)")
+		(uuid "26c410c8-ac44-490f-a6b9-b568c36729c2")
+	)
+	(segment
+		(start 144 133.86)
+		(end 144 138.5)
+		(width 0.6)
+		(layer "B.Cu")
+		(net "Net-(Q1-B)")
+		(uuid "c2dcdb76-bcd6-4294-8598-bac97096470a")
+	)
+	(segment
+		(start 146.54 138.5)
+		(end 146.54 144.02)
+		(width 0.8)
+		(layer "B.Cu")
+		(net "Net-(D1-A)")
+		(uuid "04a0c5c6-416b-4902-be90-3fc9ee8230e9")
+	)
+	(segment
+		(start 146.54 144.02)
+		(end 172 144.02)
+		(width 0.8)
+		(layer "B.Cu")
+		(net "Net-(D1-A)")
+		(uuid "6f7cefba-07d1-42c0-9b76-79a4e5824cdb")
+	)
+	(segment
+		(start 172 144.02)
+		(end 176.5 144.02)
+		(width 0.8)
+		(layer "B.Cu")
+		(net "Net-(D1-A)")
+		(uuid "c0932615-4ec2-41f4-99af-3644c47bb90d")
+	)
+	(segment
+		(start 168 144.02)
+		(end 168 138.94)
+		(width 0.8)
+		(layer "B.Cu")
+		(net "Net-(D1-A)")
+		(uuid "f348dd17-b680-4a93-9fd2-2c5a1aff3067")
+	)
+	(segment
+		(start 92 129.54)
+		(end 92 118.62)
+		(width 0.6)
+		(layer "B.Cu")
+		(net "/BAT+")
+		(uuid "769d8bf8-6b8e-4b4d-be6f-e6280a411b10")
+	)
+	(segment
+		(start 92 118.62)
+		(end 94 118.62)
+		(width 0.6)
+		(layer "B.Cu")
+		(net "/BAT+")
+		(uuid "7dac1706-e894-4d25-ba8d-15c6e2ea3764")
+	)
+	(segment
+		(start 90 129.54)
+		(end 92 129.54)
+		(width 0.6)
+		(layer "B.Cu")
+		(net "/BAT+")
+		(uuid "f72fb157-31f2-4b96-9f7e-a77c6b97d1a7")
+	)
+	(embedded_fonts no)
+)
